@@ -1,8 +1,8 @@
 # 📋 Control de Asistencias · Registro Universitario
 
 [![GitHub Pages](https://img.shields.io/badge/Demo%20en%20vivo-GitHub%20Pages-059669?style=for-the-badge&logo=github)](https://diegol117.github.io/control-asistencias-universidad/)
-[![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)](LICENSE)
-[![Sin Backend](https://img.shields.io/badge/100%25%20Cliente-HTML%20%7C%20JS%20%7C%20Tailwind-334155?style=for-the-badge)]()
+[![Licencia MIT](https://img.shields.io/badge/LICENCIA-MIT-0284C7?style=for-the-badge)]()
+[![Sin Backend](https://img.shields.io/badge/100%25%20CLIENT--SIDE-HTML%20%7C%20JS%20%7C%20TAILWIND-334155?style=for-the-badge)]()
 
 Aplicación web ligera, gratuita y **100% client-side** diseñada para profesores y docentes universitarios que necesitan llevar el **control de asistencias por asignatura y sección** de forma rápida, visual y lista para entregar a coordinación académica o control de estudios.
 
